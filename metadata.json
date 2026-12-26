@@ -1,0 +1,5 @@
+{
+  "name": "Traffic Dash 3D",
+  "description": "A 3D browser traffic-dodging driving game powered by Three.js and Web Audio.",
+  "requestFramePermissions": []
+}

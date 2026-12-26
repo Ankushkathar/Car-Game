@@ -1,0 +1,16 @@
+{
+  "name": "traffic-dash-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Traffic Dash 3D — 3D browser driving game built with Three.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check game.js",
+    "lint": "node --check server.js && node --check game.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
